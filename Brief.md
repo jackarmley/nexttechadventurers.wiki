@@ -29,7 +29,8 @@ An intro section with an image and a short paragraph of text selling the locatio
 	
 	[Image]
 
-	The culinary and cultural capital of Europe, France is a must-see we’ve always wanted to visit! It’s chock full of galleries, cafes and beautiful scenery. Whether on a day trip with the Eurostar or a week traveling round you’ll never run out of things to do!
+	The culinary and cultural capital of Europe, France is a must-see we’ve always wanted to visit! 
+It’s chock full of galleries, cafes and beautiful scenery. Whether on a day trip with the Eurostar or a week traveling round you’ll never run out of things to do!
 
 ### Wishlist
 
@@ -37,7 +38,8 @@ A interactive wishlist section containing your top 10 things to do. Each item ca
 
 	“Our top 10 must-dos when in France”
 
-	France is so packed full of stuff we found it hard to whittle it down, but we’ve given it our best shot.
+	France is so packed full of stuff we found it hard to whittle it down, 
+but we’ve given it our best shot.
 
 	- Visit the Louvre
 	- Eat Snails in Paris
@@ -56,7 +58,8 @@ A gallery section with thumbnails of evocative and exciting imagery from your de
 
 	“France in pictures”
 
-	We had a whip round and gathered our 10 favorite pics of France. We hope it feels like you’re there!
+	We had a whip round and gathered our 10 favorite pics of France. 
+We hope it feels like you’re there!
 
 	[image] x 10
 
@@ -84,7 +87,8 @@ A “behind the scenes” section listing your team, the key technologies you us
 
 	“Building My Dream Destination”
 
-	“My Dream Destination” was built by a team of [x] over 5 days as a work-experience project at Expedia.
+	“My Dream Destination” was built by a team of [x] over 
+5 days as a work-experience project at Expedia.
 
 	**The team**
 	
