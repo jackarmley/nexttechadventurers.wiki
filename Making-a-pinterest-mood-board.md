@@ -11,9 +11,13 @@ On the board, pin:
   - [Expedia](http://www.expedia.com/)
   - [Popsugar Travel](https://www.popsugar.com/travel/)
 	
-This will help you to define a look-and-feel for your site. If you need help to think how this works, do a 5-second test. Look at a website for 5 seconds and tell your team mate from that 5 seconds what you thought the site was about. 5 seconds is a long time for a first impression and layout, colors, fonts and imagery help define this first impression!
+This will help you to define a look-and-feel for your site. 
 
-e.g.:
+## Need help? Take the 5 second test
+
+If you need help to think how this works, do a 5-second test. Look at a website for 5 seconds and tell your team mate from that 5 seconds what you thought the site was about. 5 seconds is a long time for a first impression and layout, colors, fonts and imagery help define this first impression!
+
+### e.g:
 
 [The times](https://www.thetimes.co.uk/)
 It looks bookish and newsy because it has very little white space and a book-style font (it’s actually called a “serif” font) and lots of black on white text.
