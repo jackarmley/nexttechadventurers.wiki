@@ -4,8 +4,8 @@ To do this, create a Pinterest board like [this one I made](https://uk.pinterest
 
 On the board, pin:
 
-- Fonts you feel supports the look and feel from http://fonts.google.com
-- A good color scheme from http://color.adobe.com
+- Fonts you feel supports the look and feel from [Google Fonts](http://fonts.google.com)
+- A good color scheme from [Adobe Color](http://color.adobe.com)
 - Any websites you like that have a similar feel or tackle a similar subject e.g.: 
   - [Grazia daily](http://www.graziadaily.co.za/grazialifestyle/take-a-bite-out-of-the-big-apple/)
   - [Expedia](http://www.expedia.com/)
