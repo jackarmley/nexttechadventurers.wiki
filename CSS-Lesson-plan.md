@@ -13,7 +13,7 @@
 
 Now let's inspect this rule with our inspector tool and change the colour.
 
-FYI to find out rules and properties [visit MDN](https://developer.mozilla.org/en-US/docs/Learn/CSS) it is a great resource.
+FYI to find out rules and properties [visit MDN](https://developer.mozilla.org/en-US/docs/Learn/CSS) it is a great resource, or (as I learnt) inspect your fave websites!
 
 ## Relating the rule to the selector
 
